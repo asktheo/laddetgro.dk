@@ -11,14 +11,35 @@
         
         <h2 class="text-2xl">Kalender</h2>
 
-        <ul class="p-2">
-        <li class="bg-gray-200">Spis Grønt Dag nr. 1 fredag d. 29. maj 2026. <a href="#nr1">Menu</a></li>
-        <li>Sommerpause i juni...<i class="fa fa-umbrella-beach text-green-500"></i></li>
-        <li>Spis Grønt Dag nr. 2 fredag d. 31. juli 2026.  <button class="inline-flex bg-gray-200 border-0 py-1 px-4 focus:outline-none hover:bg-cyan-200 rounded text-lg"><a href="https://fairbillet.dk/t564/Spis_Gr%C3%B8nt_Dag_nr_2_-_juli">Køb billet!</a></button></li>
-        <li>Spis Grønt Dag nr. 3 fredag d. 28. aug 2026</li>
-        <li>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</li>
-        <li>Spis Grønt Dag nr. 5 fredag d. 30. okt 2026</li>
-        <li>Spis Grønt Dag nr. 6 forv d. 26. marts 2027</li>
+        <ul class="p-2 space-y-2">
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 1 fredag d. 29. maj 2026.</span>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr1">Menu</a>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Sommerpause i juni...<i class="fa fa-umbrella-beach text-green-500 ml-2"></i></span>
+          <span class="w-24"></span>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 2 fredag d. 31. juli 2026</span>
+          <span class="inline-flex rounded bg-red-200 px-2 text-lg">Udsolgt</span>
+        </li>
+        <li class="flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 3 fredag d. 28. aug 2026</span>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="https://fairbillet.dk/t572/Spis_Gr%C3%B8nt_Dag_nr_3">Køb</a>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</span>
+          <span class="w-24"></span>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 5 fredag d. 30. okt 2026</span>
+          <span class="w-24"></span>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 6 forv d. 26. marts 2027</span>
+          <span class="w-24"></span>
+        </li>
       </ul>
       <p>Menuen kan ændre sig helt frem til arrangementsdatoen, da den er afhængig af
         udbuddet af grønt, og hvem der svinger skeen på dagen</p>
@@ -49,12 +70,12 @@
       </p>
 
       <!-- Billeder fra haven og aktiviteter -->
+
       <figure class="image-row pb-4">
-        <img src="../assets/SpisGroentdage.jpg" alt="Spis Grønt Dag - pilot - i solrigt forårsvejr" />
-        <figcaption class="text-sm">
-          Aktivitet og hygge i haven. Her er drivhus, telt og bålsted. Vi laver maden i udekøkkenet på bål, en
-          gasgrill og gas-kogeø.
-        </figcaption>
+          <img src="../assets/spgd1.jpg" alt="Spis Grønt Dag #1 i solskin" />
+          <figcaption class="text-sm">
+          God stemning, eminent samarbejde og fint vejr til premieren på Spis Grønt Dage!
+          </figcaption>
       </figure>
 
 

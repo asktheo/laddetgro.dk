@@ -1,8 +1,7 @@
-import { useRouter } from 'vue-router'
 import { watch } from 'vue'
+import router from '../router'
 
 export function useMetaTags() {
-  const router = useRouter()
 
   const pageMetaData: Record<string, { title: string; description: string; keywords: string; image: string }> = {
     home: {
