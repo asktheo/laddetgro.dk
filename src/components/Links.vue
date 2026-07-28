@@ -1,3 +1,24 @@
+<script setup lang="ts">
+import { useHead } from '@unhead/vue'
+
+useHead({
+  title: 'Links - LAD DET GRO',
+  meta: [
+    { name: 'description', content: 'Brugbare links til projekter og organisationer inden for grønt og bæredygtighed' },
+    { name: 'keywords', content: 'links, ressourcer, grønt, bæredygtighed, netværk, nabofællesskab' },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: 'https://laddetgro.dk/links' },
+    { property: 'og:title', content: 'Links - LAD DET GRO' },
+    { property: 'og:description', content: 'Brugbare links til projekter og organisationer inden for grønt og bæredygtighed' },
+    { property: 'og:image', content: 'https://laddetgro.dk/og-image-links.jpg' },
+    { property: 'og:locale', content: 'da_DK' },
+    { name: 'bluesky:title', content: 'Links - LAD DET GRO' },
+    { name: 'bluesky:description', content: 'Brugbare links til projekter og organisationer inden for grønt og bæredygtighed' },
+    { name: 'bluesky:image', content: 'https://laddetgro.dk/og-image-links.jpg' }
+  ]
+})
+</script>
+
 <template>
     <article id="links">
 

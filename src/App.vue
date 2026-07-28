@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Navigation from '@/components/nav/navigation.vue';
+import Navigation from '@/components/nav/navigation.vue'
 </script>
 
 <template>

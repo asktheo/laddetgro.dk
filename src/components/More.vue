@@ -1,4 +1,22 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue'
+
+useHead({
+  title: 'LAD DET GRO - Mere Information',
+  meta: [
+    { name: 'description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
+    { name: 'keywords', content: 'grønt, kolding, bæredygtighed, miljø, nabofællesskab' },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: 'https://laddetgro.dk/more' },
+    { property: 'og:title', content: 'LAD DET GRO - Mere Information' },
+    { property: 'og:description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
+    { property: 'og:image', content: 'https://laddetgro.dk/og-image-more.jpg' },
+    { property: 'og:locale', content: 'da_DK' },
+    { name: 'bluesky:title', content: 'LAD DET GRO - Mere Information' },
+    { name: 'bluesky:description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
+    { name: 'bluesky:image', content: 'https://laddetgro.dk/og-image-more.jpg' }
+  ]
+})
 </script>
 <template>
     <article id="laddetgro">

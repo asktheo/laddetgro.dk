@@ -1,3 +1,23 @@
+<script setup lang="ts">
+import { useHead } from '@unhead/vue'
+
+useHead({
+  title: 'Spis Grønt Dage - LAD DET GRO',
+  meta: [
+    { name: 'description', content: 'Spis Grønt Dage - Grøn madlavning og fællesspisning i Kolding' },
+    { name: 'keywords', content: 'spis grønt, beredskab, bæredygtighed, kolding, fællesspisning, maddannelse, madkultur, fødevarer' },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: 'https://laddetgro.dk/spisgroentdage' },
+    { property: 'og:title', content: 'Spis Grønt Dage - LAD DET GRO' },
+    { property: 'og:description', content: 'Spis Grønt Dage - Grøn madlavning og fællesspisning i Kolding' },
+    { property: 'og:image', content: 'https://laddetgro.dk/og-image-spisgroentdage.jpg' },
+    { property: 'og:locale', content: 'da_DK' },
+    { name: 'bluesky:title', content: 'Spis Grønt Dage - LAD DET GRO' },
+    { name: 'bluesky:description', content: 'Spis Grønt Dage - Grøn madlavning og fællesspisning i Kolding' },
+    { name: 'bluesky:image', content: 'https://laddetgro.dk/og-image-spisgroentdage.jpg' }
+  ]
+})
+</script>
 <template>
   <article id="spis-groent-dage">
 
