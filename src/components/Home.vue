@@ -25,7 +25,7 @@ useHead({
         <h1 class="text-3xl">DET GROR!</h1>
 
         <section id="sect_nyt" class="mb-4">
-            Vi har udsolgt til Spis Grønt dag # 2, men du kan allerede nu sikre dig en billet til #3! <button class="inline-flex bg-gray-200 border-0 py-1 px-4 focus:outline-none hover:bg-cyan-200 rounded text-lg">
+            Fredag d. 28. august afholder vi Spis Grønt Dag #3, og inden længe åbner vi for salg af billetter til #4! <button class="inline-flex bg-gray-200 border-0 py-1 px-4 focus:outline-none hover:bg-cyan-200 rounded text-lg">
                 <a href="spisgroentdage">Se kalenderen</a>
             </button>
         </section>

@@ -2,20 +2,20 @@
 import { useHead } from '@unhead/vue'
 
 useHead({
-  title: 'LAD DET GRO - Mere Information',
-  meta: [
-    { name: 'description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
-    { name: 'keywords', content: 'grønt, kolding, bæredygtighed, miljø, nabofællesskab' },
-    { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://laddetgro.dk/more' },
-    { property: 'og:title', content: 'LAD DET GRO - Mere Information' },
-    { property: 'og:description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
-    { property: 'og:image', content: 'https://laddetgro.dk/og-image-more.jpg' },
-    { property: 'og:locale', content: 'da_DK' },
-    { name: 'bluesky:title', content: 'LAD DET GRO - Mere Information' },
-    { name: 'bluesky:description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
-    { name: 'bluesky:image', content: 'https://laddetgro.dk/og-image-more.jpg' }
-  ]
+    title: 'LAD DET GRO - Mere Information',
+    meta: [
+        { name: 'description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
+        { name: 'keywords', content: 'grønt, kolding, bæredygtighed, miljø, nabofællesskab' },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:url', content: 'https://laddetgro.dk/more' },
+        { property: 'og:title', content: 'LAD DET GRO - Mere Information' },
+        { property: 'og:description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
+        { property: 'og:image', content: 'https://laddetgro.dk/og-image-more.jpg' },
+        { property: 'og:locale', content: 'da_DK' },
+        { name: 'bluesky:title', content: 'LAD DET GRO - Mere Information' },
+        { name: 'bluesky:description', content: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling' },
+        { name: 'bluesky:image', content: 'https://laddetgro.dk/og-image-more.jpg' }
+    ]
 })
 </script>
 <template>
@@ -28,9 +28,16 @@ useHead({
                 LAD DET GRO er et dyrkningsfællesskab med en stor have på <a href="/FGU">FGU's</a> grund i
                 Kolding/Harte. Haven er startet i 2025 af Line, som med hjælp fra frivillige dyrker ca. 600
                 m<sup>2</sup> bede med grøntsager og urter.
-                I april '26 har skolen opført et drivhus, som vil blive fyldt af over 100 tomatplanter og meget andet,
-                der bedst trives der.<br />
-                LAD DET GRO på <a href="https://www.facebook.com/groups/557424813585411">Facebook - privat gruppe</a>
+            <figure class="image-row pb-4">
+                <img src="../assets/20260731_haven_m_net.jpg" alt="Haven i ult. juli med net over bedene" />
+                <figcaption class="text-sm">
+                    Haven i ult. juli med net over bedene!
+                </figcaption>
+            </figure>
+
+            I april '26 har skolen opført et drivhus, som nu rummer over 100 tomatplanter og meget andet,
+            der bedst trives der.<br />
+            LAD DET GRO på <a href="https://www.facebook.com/groups/557424813585411">Facebook - privat gruppe</a>
             </p>
         </section>
 
@@ -42,14 +49,14 @@ useHead({
                 parcelhushave til et stort og funktionelt spisekammer. Hendes mål er at blive så selvforsynende
                 som muligt, og hun har gennem 10 år udviklet haven til et sted fyldt med højbede, drivhus,
                 orangeri og et hønsehus med 10–11 høns.
-                <br/>
+                <br />
                 Gennem Facebook-gruppen <a
                     href="https://www.facebook.com/groups/117146212287840/permalink/296467177689075/">Den
                     selvforsynende familie</a> deler hun råd, erfaringer
                 og praktiske tips med andre, der ønsker at komme i gang med selvforsyning eller dyrkning i lille
                 skala. Gruppen er et aktivt fællesskab, hvor hun besvarer spørgsmål fra medlemmerne og deler
                 indblik i sin have året rundt.
-                <br/>
+                <br />
                 Lines arbejde og mission er i flere omgange blevet skildret på bl.a. <a
                     href="https://www.tvsyd.dk/kolding/line-vil-dyrke-al-sin-mad-selv-i-sin-parcelhus-have">TV Syd</a>
                 og <a
