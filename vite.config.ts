@@ -11,8 +11,10 @@ export default defineConfig({
     vue(),
     vueDevTools(),
     tailwindcss()
-
   ],
+  server: {
+    port:8080
+  },  
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))

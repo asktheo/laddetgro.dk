@@ -1,5 +1,34 @@
 <script setup lang="ts">
 import { useHead } from '@unhead/vue'
+import axios from 'axios'
+import { onMounted, ref } from 'vue'
+
+import type { meanScoreType } from '../types/meanScoreType'
+
+const meanScoreByEvent = ref<Record<number, meanScoreType | null>>({})
+
+const getMeanScore = async (eventNr: number): Promise<meanScoreType | null> => {
+  const apiUrl = import.meta.env.VITE_VUE_API_BASE_URL
+  if (!apiUrl) {
+    console.error('API base URL is not defined')
+    return null
+  }
+
+  try {
+    const response = await axios.get<meanScoreType>(`${apiUrl}stat/mean/${eventNr}`)
+    meanScoreByEvent.value[eventNr] = response.data
+    return response.data
+  } catch (error) {
+    console.error(`Failed to load mean score for event ${eventNr}:`, error)
+    meanScoreByEvent.value[eventNr] = null
+    return null
+  }
+}
+
+onMounted(async () => {
+  await getMeanScore(0)
+  await getMeanScore(3)
+})
 
 useHead({
   title: 'Spis Grønt Dage - LAD DET GRO',
@@ -24,33 +53,38 @@ useHead({
     <h1 class="text-3xl">Spis Grønt Dage</h1>
 
     <section id="sect_go_to">
-      <p class="p-2">Hver sidste fredag i måneden er Spis Grønt Dag! <br />Arrangementerne planlægges et ad gangen ca.
-        14 dage i forvejen, og du kan straks herefter købe billet via et link til <a
-          href="fairbillet.dk">Fairbillet.dk</a>. <br />Prisen for
-        billetten kan variere fra gang til gang (regn med 80 - 120 kr).</p>
-        
-        <h2 class="text-2xl">Kalender</h2>
+      <p class="p-2">Hver sidste fredag i måneden er Spis Grønt Dag! <br />4-5 uger før kan du købe billet via et link
+        til <a href="fairbillet.dk">Fairbillet.dk</a>. <br />Billetprisen kan variere fra gang til gang og har indtil
+        videre været 94 kr.</p>
 
-        <ul class="p-2 space-y-2">
+      <h2 class="text-2xl">Kalender</h2>
+
+      <ul class="p-2 space-y-2">
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 0 (pilot) fredag d. 24. april 2026.</span>
+          <div v-if="meanScoreByEvent[0]"><span v-for="i in 4" :key="i" class="fa-solid fa-star" :class="i <= Math.round(meanScoreByEvent[0].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr1">Menu</a>
+        </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 1 fredag d. 29. maj 2026.</span>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr1">Menu</a>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Sommerpause i juni...<i class="fa fa-umbrella-beach text-green-500 ml-2"></i></span>
+          <span>Sommerpause i juni...<i class="fa fa-umbrella-beach text-violet-300 ml-2"></i></span>
           <span class="w-24"></span>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 2 fredag d. 31. juli 2026</span>
-          <span class="inline-flex rounded bg-red-200 px-2 text-lg">Udsolgt</span>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr2">Menu</a>
         </li>
-        <li class="flex items-start justify-between gap-4 rounded px-3 py-1">
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 3 fredag d. 28. aug 2026</span>
-          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="https://fairbillet.dk/t572/Spis_Gr%C3%B8nt_Dag_nr_3">Køb</a>
+          <div v-if="meanScoreByEvent[3]"><span v-for="i in 4" :key="i" class="fa-solid fa-star" :class="i <= Math.round(meanScoreByEvent[3].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr3">Menu</a>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</span>
-          <span class="w-24"></span>
+          <span class="inline-flex rounded px-2 text-sm">Billetsalg åbner snart!</span>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 5 fredag d. 30. okt 2026</span>
@@ -92,10 +126,10 @@ useHead({
       <!-- Billeder fra haven og aktiviteter -->
 
       <figure class="image-row pb-4">
-          <img src="../assets/spgd1.jpg" alt="Spis Grønt Dag #1 i solskin" />
-          <figcaption class="text-sm">
+        <img src="../assets/spgd1.jpg" alt="Spis Grønt Dag #1 i solskin" />
+        <figcaption class="text-sm">
           God stemning, eminent samarbejde og fint vejr til premieren på Spis Grønt Dage!
-          </figcaption>
+        </figcaption>
       </figure>
 
 
@@ -120,6 +154,32 @@ useHead({
         Cremet forårssuppe med urter fra haven<br />
         Ciabatta grillbrød<br />
         Cashewnødde-smør med urter<br />
+      </p>
+      <hr />
+    </section>
+
+    <section id="spgr_2" class="mb-4">
+      <p style="text-align: center;"><a name="nr2">Spis Grønt Dag nr. 2</a><br />MENU</p>
+      <figure class="image-row pb-4">
+        <img class="w-3/5 mx-auto" src="../assets/menu_nr2.jpg" alt="Menuen til Spis Grønt Dag #2" />
+      </figure>
+    </section>
+
+    <section id="spgr_3" class="mb-4">
+      <p style="text-align: center;"><a name="nr3">Spis Grønt Dag nr. 3</a><br />MENU</p>
+      <hr />
+      <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
+
+        Tomat-carpaccio med hjemmelavet nødde-mozzarella<br />
+        Majroe forklædt som Bresaola<br />
+        Smuk salat med årstidens frugter og bær fra Lines villahave<br />
+        Italiensk rå rødbedesalat<br />
+        Farvede gulerødder med sommerhonning<br />
+        Grillet squash med cannellini-dip<br />
+        Derudover:<br />
+        Velkomstdrink: Bobler af Discovery-æbler<br />
+        Snacks: Squashsuppe med hvidløgsbrød-croutoner<br />
+        Dessert: Gul overraskelse<br />
       </p>
       <hr />
     </section>
