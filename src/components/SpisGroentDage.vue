@@ -52,17 +52,41 @@ useHead({
 
     <h1 class="text-3xl">Spis Grønt Dage</h1>
 
-    <section id="sect_go_to">
+    <section id="sect_kommende" class="mb-4">
       <p class="p-2">Hver sidste fredag i måneden er Spis Grønt Dag! <br />4-5 uger før kan du købe billet via et link
-        til <a href="fairbillet.dk">Fairbillet.dk</a>. <br />Billetprisen kan variere fra gang til gang og har indtil
+        til <a href="https://fairbillet.dk">Fairbillet.dk</a>. <br />Billetprisen kan variere fra gang til gang og har indtil
         videre været 94 kr.</p>
 
-      <h2 class="text-2xl">Kalender</h2>
+      <h2 class="text-2xl mt-4">Kommende arrangementer</h2>
+
+      <ul class="p-2 space-y-2">
+
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</span>
+          <span class="inline-flex rounded bg-gray-200 px-2 text-lg text-amber-500">Udsolgt</span>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt <b>lørdag</b> d. 31. okt 2026 <b>kl. 10:00</b></span>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="https://fairbillet.dk/t583/Spis_Gr%C3%B8nt_L%C3%B8rdag">Køb</a>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 6 fredag d. 26. marts 2027 (forventet)</span>
+          <span class="w-24"></span>
+        </li>
+      </ul>
+      <p>Menuen kan ændre sig helt frem til arrangementsdatoen, da den er afhængig af
+        udbuddet af grønt, og hvem der svinger skeen på dagen.</p>
+    </section>
+
+    <section id="sect_tidligere" class="mb-4">
+
+      <h2 class="text-2xl">Tidligere</h2>
 
       <ul class="p-2 space-y-2">
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 0 (pilot) fredag d. 24. april 2026.</span>
-          <div v-if="meanScoreByEvent[0]"><span v-for="i in 4" :key="i" class="fa-solid fa-star" :class="i <= Math.round(meanScoreByEvent[0].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <div v-if="meanScoreByEvent[0]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
+              :class="i <= Math.round(meanScoreByEvent[0].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr1">Menu</a>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
@@ -79,25 +103,12 @@ useHead({
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 3 fredag d. 28. aug 2026</span>
-          <div v-if="meanScoreByEvent[3]"><span v-for="i in 4" :key="i" class="fa-solid fa-star" :class="i <= Math.round(meanScoreByEvent[3].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <div v-if="meanScoreByEvent[3]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
+              :class="i <= Math.round(meanScoreByEvent[3].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr3">Menu</a>
         </li>
-        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</span>
-          <span class="inline-flex rounded px-2 text-sm">Billetsalg åbner snart!</span>
-        </li>
-        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Spis Grønt Dag nr. 5 fredag d. 30. okt 2026</span>
-          <span class="w-24"></span>
-        </li>
-        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Spis Grønt Dag nr. 6 forv d. 26. marts 2027</span>
-          <span class="w-24"></span>
-        </li>
-      </ul>
-      <p>Menuen kan ændre sig helt frem til arrangementsdatoen, da den er afhængig af
-        udbuddet af grønt, og hvem der svinger skeen på dagen</p>
 
+      </ul>
     </section>
 
     <section id="sect_spis-groent-dage" class="mb-4">
