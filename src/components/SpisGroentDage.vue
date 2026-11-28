@@ -118,7 +118,7 @@ useHead({
           <span>Spis Grønt Dag nr. 5 lørdag d. 31. okt 2026</span>
           <div v-if="meanScoreByEvent[5]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
               :class="i <= Math.round(meanScoreByEvent[5].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
-          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr5">Menu</a>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#spgd5">Menu</a>
         </li>          
 
       </ul>
@@ -235,10 +235,15 @@ Syltede gulerødder<br/>
       <hr />
     </section>
     <section id="spgr_5" class="mb-4">
-      <p style="text-align: center;"><a name="nr5">Spis Grønt Dag nr. 5</a><br />MENU</p>
+      <a name="nr5" id="nr5"></a>
+      <p style="text-align: center;"><a name="spgd5" id="spgd5">Spis Grønt Dag nr. 5</a><br />MENU</p>
       <hr />
       <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
-      ... kommer snart ...
+        Fladbrød uden olie og gær<br />        
+        Grøntsagswok med kikærter, quinoa og friske krydderurter<br />
+        Rødbedesalat med ananaskirsebær, ingefær og æblecidereddike<br />
+        Grillet Hokkaido med rosmarin, salvie, hvidløg og ristede mandler<br />
+        Sprød havesalat med cremet solsikkedressing og spiselige blomster<br />
       </p>
       <hr />
     </section>     
