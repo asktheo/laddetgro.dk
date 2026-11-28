@@ -184,9 +184,16 @@ useHead({
 
     <section id="spgr_2" class="mb-4">
       <p style="text-align: center;"><a name="nr2">Spis Grønt Dag nr. 2</a><br />MENU</p>
-      <figure class="image-row pb-4">
-        <img class="w-3/5 mx-auto" src="../assets/menu_nr2.jpg" alt="Menuen til Spis Grønt Dag #2" />
-      </figure>
+      <hr />
+      <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
+        🌼 Fermenteret, frisk og let boblende morgenfrue-ingefærsoda<br />
+        🥒 Sprøde zucchini-fritter med cremet dip<br />
+        🥔 Sauterede kartofler og glaskål med grøntsagsfond, smør og friske urter<br />
+        🫘 Umami-rødbedebøffer<br />
+        🥬 Miso-bagt spidskål med urter og sort sesam<br />
+        🍫 Pandekage-dessert i wok med skjult grønt og blåbær
+      </p>
+      <hr />
     </section>
 
     <section id="spgr_3" class="mb-4">
