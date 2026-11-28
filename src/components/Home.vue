@@ -20,29 +20,30 @@ useHead({
 </script>
 
 <template>
-    <article id="laddetgro">
+  <article id="laddetgro">
 
-        <h1 class="text-3xl">DET GROR!</h1>
+    <h1 class="text-3xl">DET GROR!</h1>
 
-        <section id="sect_nyt" class="mb-4">
-            Lørdag d. 31. oktober kl. 10-13:30 bliver Spis Grønt Dag #5 og årets sidste! <button class="inline-flex bg-gray-200 border-0 py-1 px-4 focus:outline-none hover:bg-cyan-200 rounded text-lg">
-                <a href="spisgroentdage">Se kalenderen</a>
-            </button>
-        </section>
+    <section id="sect_nyt" class="mb-4">
+      Lørdag d. 31. oktober kl. 10-13:30 bliver Spis Grønt Dag #5 og årets sidste! <button
+        class="inline-flex bg-gray-200 border-0 py-1 px-4 focus:outline-none hover:bg-cyan-200 rounded text-lg">
+        <a href="spisgroentdage">Se kalenderen</a>
+      </button>
+    </section>
 
-        <section id="sect_seneste" class="mb-4">
-                  <figure class="image-row pb-4">
-          <img src="../assets/home.jpg" alt="Drivhuset i maj | Line i haven i maj" />
-          <figcaption class="text-sm">
-            Drivhuset i maj | Line i haven i maj
-          </figcaption>
+    <section id="sect_seneste" class="mb-4">
+      <figure class="image-row pb-4">
+        <img src="../assets/spgd4.jpg" alt="Maden tilberedes på spis grønt dagen i september" />
+        <figcaption class="text-sm">
+          Højt humør og madlavning på spis grønt dagen i september
+        </figcaption>
       </figure>
 
-        </section>
+    </section>
 
 
 
-    </article>
+  </article>
 
 
 </template>

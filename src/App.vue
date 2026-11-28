@@ -14,7 +14,7 @@ import Navigation from '@/components/nav/navigation.vue'
   <!-- Footer -->
   <footer class=" text-slate-300 p-4 text-center text-sm">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pt-8">
-      <div class="p-2 bg-green-900"><a href="https://nordeafonden.dk/det-stoetter-vi/liv-i-det-lokale"><img
+      <div class="p-2 bg-green-900"><a href="https://nordeafonden.dk/det-har-vi-stoettet/spis-groent-dage"><img
             src="@/assets/NordeaFonden_Logo_Payoff_White_RGB.png" style="width:400px;height:auto" /></a></div>      
       <div class="p-2"><a href="https://kolding.dk"><img
             src="https://static.moliri.dk/koldingkommune/dist/icons/headerLogo.svg" /></a></div>

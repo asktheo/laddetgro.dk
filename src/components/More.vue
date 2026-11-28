@@ -28,13 +28,14 @@ useHead({
                 LAD DET GRO er et dyrkningsfællesskab med en stor have på <a href="/FGU">FGU's</a> grund i
                 Kolding/Harte. Haven er startet i 2025 af Line, som med hjælp fra frivillige dyrker ca. 600
                 m<sup>2</sup> bede med grøntsager og urter.
+            </p>
             <figure class="image-row pb-4">
                 <img src="../assets/20260731_haven_m_net.jpg" alt="Haven i ult. juli med net over bedene" />
                 <figcaption class="text-sm">
                     Haven i ult. juli med net over bedene!
                 </figcaption>
             </figure>
-
+            <p>
             I april '26 har skolen opført et drivhus, som nu rummer over 100 tomatplanter og meget andet,
             der bedst trives der.<br />
             LAD DET GRO på <a href="https://www.facebook.com/groups/557424813585411">Facebook - privat gruppe</a>

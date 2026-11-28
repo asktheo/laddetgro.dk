@@ -28,6 +28,8 @@ const getMeanScore = async (eventNr: number): Promise<meanScoreType | null> => {
 onMounted(async () => {
   await getMeanScore(0)
   await getMeanScore(3)
+  await getMeanScore(4)  
+  await getMeanScore(5)  
 })
 
 useHead({
@@ -60,19 +62,22 @@ useHead({
       <h2 class="text-2xl mt-4">Kommende arrangementer</h2>
 
       <ul class="p-2 space-y-2">
-
-        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</span>
-          <span class="inline-flex rounded bg-gray-200 px-2 text-lg text-amber-500">Udsolgt</span>
-        </li>
-        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Spis Grønt <b>lørdag</b> d. 31. okt 2026 <b>kl. 10:00</b></span>
-          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="https://fairbillet.dk/t583/Spis_Gr%C3%B8nt_L%C3%B8rdag">Køb</a>
-        </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 6 fredag d. 26. marts 2027 (forventet)</span>
           <span class="w-24"></span>
         </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 7 fredag d. 30. april 2027 (forventet)</span>
+          <span class="w-24"></span>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 8 fredag d. 28. maj 2027 (forventet)</span>
+          <span class="w-24"></span>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 9 fredag d. 25. juni 2027 (forventet)</span>
+          <span class="w-24"></span>
+        </li>                        
       </ul>
       <p>Menuen kan ændre sig helt frem til arrangementsdatoen, da den er afhængig af
         udbuddet af grønt, og hvem der svinger skeen på dagen.</p>
@@ -84,7 +89,7 @@ useHead({
 
       <ul class="p-2 space-y-2">
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Spis Grønt Dag nr. 0 (pilot) fredag d. 24. april 2026.</span>
+          <span>Spis Grønt Dag nr. 0 fredag d. 24. april 2026.</span>
           <div v-if="meanScoreByEvent[0]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
               :class="i <= Math.round(meanScoreByEvent[0].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr1">Menu</a>
@@ -92,10 +97,6 @@ useHead({
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 1 fredag d. 29. maj 2026.</span>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr1">Menu</a>
-        </li>
-        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
-          <span>Sommerpause i juni...<i class="fa fa-umbrella-beach text-violet-300 ml-2"></i></span>
-          <span class="w-24"></span>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 2 fredag d. 31. juli 2026</span>
@@ -107,6 +108,18 @@ useHead({
               :class="i <= Math.round(meanScoreByEvent[3].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr3">Menu</a>
         </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</span>
+          <div v-if="meanScoreByEvent[4]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
+              :class="i <= Math.round(meanScoreByEvent[4].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr4">Menu</a>
+        </li>
+        <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
+          <span>Spis Grønt Dag nr. 5 lørdag d. 31. okt 2026</span>
+          <div v-if="meanScoreByEvent[5]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
+              :class="i <= Math.round(meanScoreByEvent[5].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr5">Menu</a>
+        </li>          
 
       </ul>
     </section>
@@ -194,5 +207,40 @@ useHead({
       </p>
       <hr />
     </section>
+    <section id="spgr_4" class="mb-4">
+      <p style="text-align: center;"><a name="nr4">Spis Grønt Dag nr. 4</a><br />MENU</p>
+      <hr />
+      <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
+        🥂 Hindbærbobler
+      </p>
+      <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
+   🌱 Squashknækbrød
+🍅 En vaskeægte umamibombe af en tomatsuppe
+      </p>
+      <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
+🥗 Årstidens bowl med masser af lækre elementer:<br/>
+
+Squash-babaganoush<br/>
+Pink fladbrød rødbede<br/>
+Fermenteret karryblomkål<br/>
+Aubergineschnitzler<br/>
+Umamifyld<br/>
+Spirer, grønt og de sødeste cherrytomater<br/>
+Krydrede gråærter<br/>
+Syltede gulerødder<br/>
+      </p>      
+      <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
+🍎 Bagte æbler med karamelliseret crunch og kanel-is
+      </p>
+      <hr />
+    </section>
+    <section id="spgr_5" class="mb-4">
+      <p style="text-align: center;"><a name="nr5">Spis Grønt Dag nr. 5</a><br />MENU</p>
+      <hr />
+      <p style="text-decoration-color: olive;text-align: center;font-style: italic;">
+      ... kommer snart ...
+      </p>
+      <hr />
+    </section>     
   </article>
 </template>
