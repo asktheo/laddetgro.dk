@@ -3,7 +3,7 @@ import Navigation from '@/components/nav/navigation.vue'
 </script>
 
 <template>
-  <div class="max-w-full-xl mx-auto p-2 lg:ps-16 lg:pe-16 pt-2 ">
+  <div class="mx-auto p-2 lg:px-4 pt-2">
     <Navigation />
     <div class="mb-2">
       <RouterView />

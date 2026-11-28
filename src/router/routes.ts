@@ -4,7 +4,7 @@ export const routes = [
     name: 'home',
     meta: {
       showInNavBar: true,
-      title: 'DET GROR!',
+      title: 'Tak for i år!',
       description: 'Velkommen til LAD DET GRO - Et projekt om at få grønt til at gro i Kolding',
       keywords: 'grønt, have, havedyrkning, kolding, bæredygtighed, lokalsamfund',
       image: 'https://laddetgro.dk/og-image-home.jpg',
@@ -54,20 +54,6 @@ export const routes = [
       hideOnMobile: false
     },
     component: () => import('@/components/SpisGroentDage.vue')
-  },
-  {
-    path: '/kontakt',
-    name: 'kontakt',
-    meta: {
-      showInNavBar: true,
-      title: 'Kontakt',
-      description: 'Kontakt LAD DET GRO for spørgsmål eller samarbejde',
-      keywords: 'kontakt, kokketjans, kok, kolding, samarbejde, projekt',
-      image: 'https://laddetgro.dk/og-image-kontakt.jpg',
-      requiresAuth: false,
-      hideOnMobile: false
-    },
-    component: () => import('@/components/Kontakt.vue')
   },
   {
     path: '/links',
