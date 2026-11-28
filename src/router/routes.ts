@@ -14,34 +14,6 @@ export const routes = [
     component: () => import('@/components/Home.vue')
   },
   {
-    path: '/more',
-    name: 'more',
-    meta: {
-      showInNavBar: true,
-      title: 'LAD DET GRO',
-      description: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling',
-      keywords: 'grønt, kolding, bæredygtighed, miljø, nabofællesskab',
-      image: 'https://laddetgro.dk/og-image-more.jpg',
-      requiresAuth: false,
-      hideOnMobile: false
-    },
-    component: () => import('@/components/More.vue')
-  },
-  {
-    path: '/fgu',
-    name: 'fgu',
-    meta: {
-      showInNavBar: true,
-      title: 'Haven på FGU',
-      description: 'FGU haven er en central del af LAD DET GRO projektet',
-      keywords: 'fgu, haven, uddannelse, kolding, grønt, dyrkning, grønsag, grøntsagsdyrkning',
-      image: 'https://laddetgro.dk/og-image-fgu.jpg',
-      requiresAuth: false,
-      hideOnMobile: false
-    },
-    component: () => import('@/components/FGU.vue')
-  },
-  {
     path: '/spisgroentdage',
     name: 'spisgroentdage',
     meta: {
@@ -54,7 +26,22 @@ export const routes = [
       hideOnMobile: false
     },
     component: () => import('@/components/SpisGroentDage.vue')
+  },  
+  {
+    path: '/more',
+    name: 'more',
+    meta: {
+      showInNavBar: true,
+      title: 'Mere',
+      description: 'Læs mere om LAD DET GRO projektet og vores mission om grøn udvikling',
+      keywords: 'grønt, kolding, bæredygtighed, miljø, nabofællesskab',
+      image: 'https://laddetgro.dk/og-image-more.jpg',
+      requiresAuth: false,
+      hideOnMobile: false
+    },
+    component: () => import('@/components/More.vue')
   },
+
   {
     path: '/links',
     name: 'links',

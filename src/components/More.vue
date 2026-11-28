@@ -21,11 +21,11 @@ useHead({
 <template>
     <article id="laddetgro">
 
-        <h1 class="text-3xl">LAD DET GRO</h1>
+        <h1 class="text-3xl">Mere ...</h1>
 
         <section id="sct_laddetgro" class="mb-4">
             <p>
-                LAD DET GRO er et dyrkningsfællesskab med en stor have på <a href="/FGU">FGU's</a> grund i
+                LAD DET GRO er et dyrkningsfællesskab med en stor have på FGU's grund i
                 Kolding/Harte. Haven er startet i 2025 af Line, som med hjælp fra frivillige dyrker ca. 600
                 m<sup>2</sup> bede med grøntsager og urter.
             </p>
@@ -41,6 +41,16 @@ useHead({
             LAD DET GRO på <a href="https://www.facebook.com/groups/557424813585411">Facebook - privat gruppe</a>
             </p>
         </section>
+
+        <section id="fgu-haven" class="mb-4">
+            <h2 class="text-2xl">Haven på FGU</h2>
+
+            <p><strong>FGU Kolding &amp; Vejen har stillet et stort areal til rådighed og skal have en stor tak for hjælp undervejs. Fx har de bygget et drivhus!</strong><br/>FGU får til gengæld en del af grøntsagerne til tilberedning i skolens kantine.</p>
+            <p>FGU står for Forberedende Grund Uddannelse – og hjælper unge, der har brug for et samlet uddannelsestilbud efter folkeskolen for at blive klar
+                til at starte på en ungdomsuddannelse eller et job.
+            </p>
+            <p><a href="https://fgukoldingvejen.dk/">Mere om uddannelsesstedet FGU</a></p>
+        </section>        
 
         <section id="sect_selvforsyning" class="mb-4">
             <h2 class="text-2xl">Om selvforsyning og Line Øskov Knudsen</h2>
