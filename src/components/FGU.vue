@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import Map from './Map.vue'
 import { useHead } from '@unhead/vue'
 
 useHead({
@@ -35,11 +34,6 @@ useHead({
             <p><a href="https://fgukoldingvejen.dk/">Mere om uddannelsesstedet FGU</a></p>
         </section>
 
-
-        <section id="kort-over-haven" class="mb-4">
-            <a name="amap"></a>
-            <Map></Map>
-        </section>
 
     </article>
 
