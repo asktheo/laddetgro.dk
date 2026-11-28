@@ -90,8 +90,8 @@ useHead({
       <ul class="p-2 space-y-2">
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 0 fredag d. 24. april 2026.</span>
-          <div v-if="meanScoreByEvent[0]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
-              :class="i <= Math.round(meanScoreByEvent[0].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <div v-if="meanScoreByEvent[0]" role="img" :aria-label="`Bedømmelse: ${Math.round(meanScoreByEvent[0].score)} ud af 4 stjerner`"><span v-for="i in 4" :key="i" class="text-lg"
+              :class="i <= Math.round(meanScoreByEvent[0].score) ? 'text-amber-500' : 'text-gray-300'">★</span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr1">Menu</a>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
@@ -104,20 +104,20 @@ useHead({
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 3 fredag d. 28. aug 2026</span>
-          <div v-if="meanScoreByEvent[3]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
-              :class="i <= Math.round(meanScoreByEvent[3].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <div v-if="meanScoreByEvent[3]" role="img" :aria-label="`Bedømmelse: ${Math.round(meanScoreByEvent[3].score)} ud af 4 stjerner`"><span v-for="i in 4" :key="i" class="text-lg"
+              :class="i <= Math.round(meanScoreByEvent[3].score) ? 'text-amber-500' : 'text-gray-300'">★</span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr3">Menu</a>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 4 fredag d. 25. sep 2026</span>
-          <div v-if="meanScoreByEvent[4]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
-              :class="i <= Math.round(meanScoreByEvent[4].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <div v-if="meanScoreByEvent[4]" role="img" :aria-label="`Bedømmelse: ${Math.round(meanScoreByEvent[4].score)} ud af 4 stjerner`"><span v-for="i in 4" :key="i" class="text-lg"
+              :class="i <= Math.round(meanScoreByEvent[4].score) ? 'text-amber-500' : 'text-gray-300'">★</span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#nr4">Menu</a>
         </li>
         <li class="bg-gray-200 flex items-start justify-between gap-4 rounded px-3 py-1">
           <span>Spis Grønt Dag nr. 5 lørdag d. 31. okt 2026</span>
-          <div v-if="meanScoreByEvent[5]"><span v-for="i in 4" :key="i" class="fa-solid fa-star"
-              :class="i <= Math.round(meanScoreByEvent[5].score) ? 'text-amber-500' : 'text-gray-300'"></span></div>
+          <div v-if="meanScoreByEvent[5]" role="img" :aria-label="`Bedømmelse: ${Math.round(meanScoreByEvent[5].score)} ud af 4 stjerner`"><span v-for="i in 4" :key="i" class="text-lg"
+              :class="i <= Math.round(meanScoreByEvent[5].score) ? 'text-amber-500' : 'text-gray-300'">★</span></div>
           <a class="inline-flex rounded bg-gray-200 px-2 text-lg hover:bg-cyan-200" href="#spgd5">Menu</a>
         </li>          
 
